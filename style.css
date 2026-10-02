@@ -1,0 +1,245 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  color: #222;
+}
+
+body a {
+  text-decoration: none;
+  color: #162040;
+}
+
+header {
+  background-color: #162040;
+  padding: 18px 40px 60px;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+}
+
+.logo-icone {
+  height: 55px;
+}
+
+.logo-nome {
+  height: 90px;
+  justify-self: center;
+}
+
+.header-2 {
+  background-color: #162040;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  height: 100px;
+  align-items: center;
+}
+
+.header-2 a {
+  color: #162040;
+  text-decoration: none;
+  align-self: center;
+  justify-self: center;
+}
+
+.header-2 h1 {
+  background-color: white;
+  font-size: 18px;
+  text-align: center;
+  border-radius: 10px;
+  padding: 8px 16px;
+  white-space: nowrap;
+}
+
+.busca {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-right: 20px;
+  justify-content: center;
+}
+
+.busca input {
+  padding: 6px 12px;
+  border: 1px solid #bbb;
+  border-radius: 20px;
+  font-size: 14px;
+  width: 160px;
+}
+
+.botao-login {
+  padding: 6px 16px;
+  border: 1px solid #bbb;
+  border-radius: 20px;
+  background-color: #e8e8e8;
+  font-size: 14px;
+  font-weight: bold;
+  color: #162040;
+}
+
+.banner {
+  background-color: #162040;
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.banner a {
+  text-decoration: none;
+}
+
+.banner h1 {
+  display: inline-block;
+  background-color: white;
+  color: #162040;
+  font-size: 16px;
+  padding: 10px 30px;
+  border-radius: 10px;
+}
+
+section {
+  padding: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.ofertas {
+  margin-bottom: 40px;
+}
+
+.ofertas h2 {
+  font-size: 20px;
+  color: #162040;
+  padding-bottom: 20px;
+}
+
+.lista-ofertas {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+  padding-bottom: 60px;
+}
+
+.oferta {
+  background-color: #162040;
+  color: white;
+  padding: 20px 30px;
+  border-radius: 8px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.oferta-titulo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #c8b89a;
+  margin-bottom: 6px;
+}
+
+.destaque h2 {
+  font-size: 26px;
+  font-weight: bold;
+  text-align: center;
+  color: #162040;
+  padding-bottom: 30px;
+}
+
+.lista-produtos {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 20px;
+}
+
+.produto {
+  border-radius: 8px;
+  text-align: center;
+  padding-bottom: 20px;
+  background-color: transparent;
+}
+
+.produto img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+}
+
+.produto-detalhes {
+  padding: 14px;
+}
+
+.produto-nome {
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 6px;
+  color: #222;
+}
+
+.preco {
+  font-size: 16px;
+  color: #162040;
+  font-weight: bold;
+}
+
+.produto button {
+  width: 100%;
+  padding: 10px;
+  background-color: #162040;
+  color: white;
+  border: none;
+  font-size: 13px;
+  border-radius: 5px;
+}
+
+.titulo-colecao {
+  padding-bottom: 50px;
+  text-align: center;
+}
+
+.titulo-colecao h1 {
+  font-size: 28px;
+  color: #162040;
+}
+
+
+footer {
+  background-color: #162040;
+  color: #c8b89a;
+  padding: 30px 40px;
+  margin-top: 60px;
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr 1fr;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-logo {
+  display: grid;
+  align-items: center;
+}
+
+footer img {
+  height: 60px;
+}
+
+.footer-links {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  gap: 20px;
+}
+
+.footer-links a {
+  color: #c8b89a;
+  font-size: 16px;
+  justify-self: center;
+  text-decoration: none;
+}
+
+.footer-texto {
+  font-size: 12px;
+  color: #888;
+  text-align: center;
+}
